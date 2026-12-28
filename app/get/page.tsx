@@ -135,7 +135,12 @@ export default async function GetPage({
       </main>
 
       <footer className="border-t border-line bg-base px-6 py-6 text-center text-xs text-muted">
-        <p>© 2026 SPOTTR · Never lift alone.</p>
+        <p>
+          © 2026 SPOTTR · Never lift alone. ·{' '}
+          <a href="mailto:support@spottrfit.com" className="hover:text-white">
+            Support
+          </a>
+        </p>
       </footer>
     </div>
   );
