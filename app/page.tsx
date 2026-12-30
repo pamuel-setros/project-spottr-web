@@ -454,6 +454,12 @@ export default function Home() {
                     >
                       Become a partner gym <span className="text-lg">→</span>
                     </a>
+                    <p className="text-sm text-muted mt-4">
+                      Questions first? Email{' '}
+                      <a href="mailto:partners@spottrfit.com" className="text-spottr hover:underline">
+                        partners@spottrfit.com
+                      </a>
+                    </p>
                   </div>
                   <div className="shrink-0 md:w-[300px]">
                     <div className="relative overflow-hidden rounded-2xl border border-line shadow-[0_12px_32px_rgba(0,0,0,0.32)]">
@@ -695,6 +701,12 @@ export default function Home() {
               className="hover:text-white rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ice focus-visible:ring-offset-2 focus-visible:ring-offset-base"
             >
               Gym Partners
+            </a>
+            <a
+              href="mailto:support@spottrfit.com"
+              className="hover:text-white rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ice focus-visible:ring-offset-2 focus-visible:ring-offset-base"
+            >
+              Support
             </a>
             <button
               type="button"
