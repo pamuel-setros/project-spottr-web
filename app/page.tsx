@@ -132,7 +132,7 @@ export default function Home() {
           </nav>
 
           <Link
-            href="/get?src=site"
+            href="/get?src=site-header"
             className="w-full sm:w-auto text-center rounded-full bg-spottr px-4 py-2 text-sm font-semibold text-black transition-colors hover:bg-spottr-deep focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ice focus-visible:ring-offset-2 focus-visible:ring-offset-base cursor-pointer"
           >
             Get SPOTTR
@@ -173,7 +173,7 @@ export default function Home() {
                     real time and breaks down exactly how it went. No generic spreadsheets. No made-up advice.
                   </p>
                   <Link
-                    href="/get?src=site"
+                    href="/get?src=site-hero"
                     className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-spottr to-ice px-8 py-3.5 text-base font-semibold text-black shadow-[0_14px_36px_rgba(52,208,88,0.25)] transition-transform duration-300 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ice focus-visible:ring-offset-2 focus-visible:ring-offset-base"
                   >
                     Get SPOTTR <span className="text-lg">→</span>
@@ -511,7 +511,7 @@ export default function Home() {
                     session, not a spreadsheet.
                   </p>
                   <Link
-                    href="/get?src=site"
+                    href="/get?src=site-footer"
                     className="inline-flex items-center gap-2 rounded-full bg-spottr px-8 py-3.5 text-base font-semibold text-black transition-colors hover:bg-spottr-deep focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ice focus-visible:ring-offset-2 focus-visible:ring-offset-base"
                   >
                     Get SPOTTR <span className="text-lg">→</span>
